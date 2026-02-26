@@ -552,7 +552,7 @@
                            <setting name="UartDmaEnable" value="false"/>
                            <setting name="UartCallbackCapability" value="true"/>
                            <array name="UartCallback">
-                              <setting name="0" value="Uart_Callback"/>
+                              <setting name="0" value="uart6ISRCallback"/>
                            </array>
                            <array name="UartCallbackParam"/>
                         </struct>

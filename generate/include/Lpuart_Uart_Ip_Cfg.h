@@ -117,7 +117,7 @@ extern Lpuart_Uart_Ip_StateStructureType Lpuart_Uart_Ip_apStateStructure[LPUART_
 #include "Uart_MemMap.h"
 #define UART_START_SEC_CODE
 #include "Uart_MemMap.h"
-extern void Uart_Callback(const uint8 HwInstance, const Lpuart_Uart_Ip_EventType Event, const void *UserData);
+extern void uart6ISRCallback(const uint8 HwInstance, const Lpuart_Uart_Ip_EventType Event, const void *UserData);
 #define UART_STOP_SEC_CODE
 #include "Uart_MemMap.h"
 
